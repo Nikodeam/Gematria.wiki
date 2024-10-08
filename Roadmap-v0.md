@@ -1,3 +1,4 @@
+# Roadmap v0
 Following page is a roadmap and general place to keep track of the updates and features complete or coming to Gematria.  
 All of this is also available on the [Discord server](https://discord.gg/aAa348YGe4) in an easier and far more frequently updated format.
 
